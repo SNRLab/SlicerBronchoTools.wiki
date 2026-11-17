@@ -16,7 +16,8 @@ This tutorial uses a porcine sample recording. See [Sample data](Home#sample-dat
 
 Some systems may appear as a camera, but others may require a video capture device to stream to a computer.
 
-<video src="Images/VideoInput_Webcam.webm" controls width="600"></video>
+https://github.com/user-attachments/assets/885d67a4-162c-49ad-a6ce-2d19c89f0132
+<p align="center">· · ·</p>
 
 ### Play a video file
 
@@ -25,7 +26,8 @@ Some systems may appear as a camera, but others may require a video capture devi
 3. Select or create an **Output Volume**. If skipped, a volume will be created when you press Play.
 4. Click **Play**. Change **Playback Speed** to play slower or faster than the video's own frame rate. Tick **Loop video** to start over at the end. Click **Pause** to stop. Drag the **Position** slider to step through the images, even while paused.
 
-<video src="Images/VideoInput_Video.webm" controls width="600"></video>
+https://github.com/user-attachments/assets/7df8424a-594d-461f-9498-21c5897c8df1
+<p align="center">· · ·</p>
 
 ### Play an image sequence
 
@@ -37,11 +39,15 @@ Some systems may appear as a camera, but others may require a video capture devi
 4. Click **Play**. The frames appear in the slice view, at the rate set in **Frame Rate**. Tick **Loop image sequence** to start over at the end. Click **Pause** to stop. Drag the **Position** slider to step through the images, even while paused.
 
 <video src="Images/VideoInput_Images.webm" controls width="600"></video>
+<p align="center">· · ·</p>
 
 ### Convert to Grayscale
 
 - Depending on the type of Output Volume selected or created, the image may be in RGB or Grayscale. A Vector Volume for RGB and a Scalar Volume for Grayscale.
 - Note: The default model of Bronchoscopic Depth Map Generation requires grayscale images, however an RGB image will be automatically converted to grayscale and can be used as an input.
+
+https://github.com/user-attachments/assets/606625d2-b339-4441-aeb3-5b896852773e
+<p align="center">· · ·</p>
 
 ### Adjust the image
 
@@ -51,5 +57,4 @@ The **Parameters** section changes the image before it is written to the output 
 - **Crop Horizontal** and **Crop Vertical**
 - **Rotation**, **Zoom**, **Horizontal Position** and **Vertical Position**
 
-
-<video src="Images/VideoInput_Parameters.webm" controls width="600"></video>
+https://github.com/user-attachments/assets/3f2151f0-5efa-4310-9a42-aa7ecd920b35

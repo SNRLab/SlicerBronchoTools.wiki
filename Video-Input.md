@@ -38,7 +38,7 @@ https://github.com/user-attachments/assets/7df8424a-594d-461f-9498-21c5897c8df1
 3. Select or create an **Output Volume**. If skipped, a volume will be created when you press Play.
 4. Click **Play**. The frames appear in the slice view, at the rate set in **Frame Rate**. Tick **Loop image sequence** to start over at the end. Click **Pause** to stop. Drag the **Position** slider to step through the images, even while paused.
 
-<video src="Images/VideoInput_Images.webm" controls width="600"></video>
+https://github.com/user-attachments/assets/3f2151f0-5efa-4310-9a42-aa7ecd920b35
 <p align="center">· · ·</p>
 
 ### Convert to Grayscale
@@ -57,4 +57,4 @@ The **Parameters** section changes the image before it is written to the output 
 - **Crop Horizontal** and **Crop Vertical**
 - **Rotation**, **Zoom**, **Horizontal Position** and **Vertical Position**
 
-https://github.com/user-attachments/assets/3f2151f0-5efa-4310-9a42-aa7ecd920b35
+https://github.com/user-attachments/assets/362bb51e-e321-4c28-ae74-9f08011b903d

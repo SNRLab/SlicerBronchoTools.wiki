@@ -15,6 +15,8 @@ This module requires PyTorch:
 
 The first time you generate a depth map, the module asks to download the model weights. They are saved in Slicer's cache folder.
 
+<p align="center">· · ·</p>
+
 ### Generate a depth map of one image
 
 1. Load an image. Either:

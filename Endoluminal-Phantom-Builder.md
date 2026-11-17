@@ -67,3 +67,8 @@ The mold is a shell around the wall. It covers the outside of the wall and lines
 2. After pouring in your material of choice and letting it cure, the next step is to remove the outer shell. Take care not to damage the phantom during this process.
 3. The final step is to remove the inner core of the mold. This can be done by breaking the pieces and extracting them using pliers. Heating the phantom can be done in order to soften the inner core to facilitate removal. Alternatively, the inner core material can be broken down through a chemical process.
 
+
+
+<img height="500" alt="PhantomMold1" src="https://github.com/user-attachments/assets/a6e2a0d0-c692-4602-ba34-a46e36a8171e" />
+
+<img height="500" alt="PhantomMold2" src="https://github.com/user-attachments/assets/34d3bf66-af60-4008-abf8-189ef8f80597" />

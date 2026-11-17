@@ -1,5 +1,3 @@
-# Endoluminal Phantom Builder
-
 Endoluminal Phantom Builder helps make a physical phantom of a hollow endoluminal structure such as airways starting from a segmentation of a lumen (the open space inside). It works in three steps:
 
 1. **Initial Segmentation**: select the lumen, its centerline and the centerline endpoints.

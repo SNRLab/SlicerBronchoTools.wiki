@@ -17,6 +17,8 @@ Endoluminal Phantom Builder helps make a physical phantom of a hollow endolumina
 - **A segmentation of the lumen**: can be segmented within 3D Slicer manually or with assistance from an extension such as [Airway Segmentation](https://github.com/Slicer/SlicerAirwaySegmentation) or [Total Segmentator](https://github.com/lassoan/SlicerTotalSegmentator). It should be a single connected segment that extends as far as the phantom should go.
 - **A centerline model and its endpoints**: one endpoint at the trachea and one at the end of each branch. These can be generated automatically if the [SlicerVMTK](https://github.com/vmtk/SlicerExtension-VMTK) extension is installed.
 
+<p align="center">· · ·</p>
+
 ### 1. Initial Segmentation
 
 1. In **Lumen Segmentation**, select the segmentation, then the lumen segment.
@@ -24,7 +26,8 @@ Endoluminal Phantom Builder helps make a physical phantom of a hollow endolumina
    - With SlicerVMTK: click **Auto-generate Centerline and Endpoints (Requires SlicerVMTK)**. This fills in **Centerline Model** and **Centerline Endpoints**.
    - Without SlicerVMTK: select a centerline model (not a markups curve) in **Centerline Model**, and a point list of the endpoints in **Centerline Endpoints**.
 
-<video src="Images/EndoluminalPhantomBuilder_Inputs.webm" controls width="600"></video>
+<img src="https://github.com/user-attachments/assets/5290b61d-6cb5-4e46-92e7-e5557f1754f2" />
+<p align="center">· · ·</p>
 
 ### 2. Wall
 
@@ -41,7 +44,8 @@ Endoluminal Phantom Builder helps make a physical phantom of a hollow endolumina
 
 For a rigid phantom or one using a flexible 3D print material, the wall can be 3D printed as-is and no more steps are required.
 
-<video src="Images/EndoluminalPhantomBuilder_Wall.webm" controls width="600"></video>
+<img src="https://github.com/user-attachments/assets/c7894848-3944-428b-b06d-6abaf3b21833" />
+<p align="center">· · ·</p>
 
 ### 3. Mold
 
@@ -56,7 +60,8 @@ The mold is a shell around the wall. It covers the outside of the wall and lines
    - **Edit in Segment Editor**: opens the mold in the Segment Editor to fix it by hand, e.g. with Paint or Erase. You may need to assign a source volume to begin editing.
 6. Click **Export and Save Model** to save the mold as a model file (an .STL for 3D printing).
 
-<video src="Images/EndoluminalPhantomBuilder_Mold.webm" controls width="600"></video>
+<img src="https://github.com/user-attachments/assets/a49043fc-bdf5-460b-a1bb-5c8f98855f05" />
+<p align="center">· · ·</p>
 
 ### 4. Casting
 

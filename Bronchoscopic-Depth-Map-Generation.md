@@ -1,5 +1,3 @@
-# Bronchoscopic Depth Map Generation
-
 Bronchoscopic Depth Map Generation uses a deep learning model (3cGAN by default) to estimate a depth map: an image representing how far away each part of an image is from the camera. It is for images from a monoscopic camera/endoscope rather than stereoscopic cameras/endoscopes. It was intended for use with [Video Input](Video-Input). In addition, the depth map can be reconstructed into a point cloud using the camera intrinsics, however the scaling will need to be manually adjusted as no true distance information is received.
 
 ![The bronchoscope image (bottom left), its depth map (bottom center) and the point cloud (top)](https://raw.githubusercontent.com/SNRLab/SlicerBronchoTools/main/Images/BronchoToolsScreenshot_2.png)
@@ -32,6 +30,9 @@ The depth map has the same size and position as the input. Brighter areas repres
 - **Use GPU if available** is ticked by default.
 - Without a GPU, the model runs on the CPU, which works but is slower.
 
+https://github.com/user-attachments/assets/a69a9995-3fc3-48c9-ba1f-ad90793ee2c5
+<p align="center">· · ·</p>
+
 ### Generate depth maps continuously
 
 1. Start playing a video, image sequence or webcam in [Video Input](Video-Input).
@@ -47,6 +48,9 @@ The depth map has the same size and position as the input. Brighter areas repres
 
 - **Use GPU if available** is ticked by default.
 - Without a GPU, the model runs on the CPU, which works but is slower.
+
+https://github.com/user-attachments/assets/690cb245-715c-4919-8cf8-aed597125f13
+<p align="center">· · ·</p>
 
 ### Generate a point cloud
 
@@ -65,6 +69,9 @@ Point settings:
 - **Depth Range**: threshold out depths outside of this range. The model's accuracy can decline at close and far distances.
 - **Pixel Density**: the percentage of pixels that are rendered as points.
 - **Color points from the input image**: colors each point with the color of its pixel in the input image.
+
+https://github.com/user-attachments/assets/bd030e31-69b8-4825-906d-1f9f78c54a6f
+<p align="center">· · ·</p>
 
 ## Publication
 

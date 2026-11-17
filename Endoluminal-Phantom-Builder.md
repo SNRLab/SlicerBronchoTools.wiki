@@ -69,6 +69,6 @@ The mold is a shell around the wall. It covers the outside of the wall and lines
 
 
 
-<img height="500" alt="PhantomMold1" src="https://github.com/user-attachments/assets/a6e2a0d0-c692-4602-ba34-a46e36a8171e" />
+<img height="400" alt="PhantomMold1" src="https://github.com/user-attachments/assets/a6e2a0d0-c692-4602-ba34-a46e36a8171e" />
 
-<img height="500" alt="PhantomMold2" src="https://github.com/user-attachments/assets/34d3bf66-af60-4008-abf8-189ef8f80597" />
+<img height="400" alt="PhantomMold2" src="https://github.com/user-attachments/assets/34d3bf66-af60-4008-abf8-189ef8f80597" />

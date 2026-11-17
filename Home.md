@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/SNRLab/SlicerBronchoTools/main/Images/BronchoToolsLogo.png" alt="" width="56" align="absmiddle"> BronchoTools
+# BronchoTools
 
 BronchoTools is a [3D Slicer](https://www.slicer.org) extension with tools originally intended for image-guided bronchoscopy.
 

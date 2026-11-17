@@ -6,8 +6,6 @@ Endoluminal Phantom Builder helps make a physical phantom of a hollow endolumina
 
 ![The wall (purple) and the mold (orange) of an airway phantom](https://raw.githubusercontent.com/SNRLab/SlicerBronchoTools/main/Images/BronchoToolsScreenshot_3.jpg)
 
-![A finished airway phantom](Images/EPB_FinishedAirwayPhantom.png)
-
 ## Tutorial
 
 ### Prerequisites

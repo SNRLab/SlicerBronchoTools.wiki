@@ -2,6 +2,8 @@
 
 BronchoTools is a [3D Slicer](https://www.slicer.org) extension with tools originally intended for image-guided bronchoscopy.
 
+<img src="https://raw.githubusercontent.com/SNRLab/SlicerBronchoTools/main/Images/BronchoTools.webp" alt="Video Input" width="720">
+
 ## Modules
 
 | Module | Description | Screenshot |

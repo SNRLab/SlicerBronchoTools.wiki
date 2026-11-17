@@ -71,7 +71,6 @@ Point settings:
 - **Color points from the input image**: colors each point with the color of its pixel in the input image.
 
 https://github.com/user-attachments/assets/bd030e31-69b8-4825-906d-1f9f78c54a6f
-<p align="center">· · ·</p>
 
 ## Publication
 

@@ -1,5 +1,3 @@
-# Video Input
-
 Video Input streams frames from a webcam, a video file or a folder of images into a volume in Slicer. Other modules can then use this volume. For example, [Bronchoscopic Depth Map Generation](Bronchoscopic-Depth-Map-Generation) can make a depth map of each frame.
 
 ![Video Input playing the porcine sample frames](https://raw.githubusercontent.com/SNRLab/SlicerBronchoTools/main/Images/BronchoToolsScreenshot_1.png)

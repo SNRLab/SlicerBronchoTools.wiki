@@ -4,7 +4,8 @@ Endoluminal Phantom Builder helps make a physical phantom of a hollow endolumina
 2. **Wall**: build a wall around the lumen. This is what the finished phantom looks like and it can be 3D printed as-is.
 3. **Mold**: build a mold around the wall for casting a flexible phantom (e.g. in silicone rubber). It can be 3D printed with the help of a dissolvable support material.
 
-![The wall (purple) and the mold (orange) of an airway phantom](https://raw.githubusercontent.com/SNRLab/SlicerBronchoTools/main/Images/BronchoToolsScreenshot_3.jpg)
+<img src="https://raw.githubusercontent.com/SNRLab/SlicerBronchoTools/main/Images/BronchoToolsScreenshot_3.jpg" height="450">
+<img src="https://github.com/user-attachments/assets/88ec0b73-8b46-4144-a5d0-8cecbf8355ee" height="450">
 
 ## Tutorial
 
